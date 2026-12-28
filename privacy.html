@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>HiKi privacy</title>
+    <meta name="description" content="What HiKi keeps about you, and who can see it." />
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#F8BC34" />
+    <link rel="icon" href="icon-192.png" />
+    <!-- Addresses here are relative, because the page sits next to the app wherever that is. -->
+    <style>
+      :root {
+        color-scheme: light dark;
+        --paper: #ffffff;
+        --ink: #1f2148;
+        --soft: #5c5f82;
+        --strong: #a06800;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #15172e;
+          --ink: #f3f4fc;
+          --soft: #abafd2;
+          --strong: #f8bc34;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font: 17px/1.55 system-ui, sans-serif;
+        -webkit-text-size-adjust: 100%;
+      }
+      header,
+      main {
+        padding-inline: max(24px, (100% - 620px) / 2);
+      }
+      header {
+        position: relative;
+        overflow: hidden;
+        padding-block: max(20px, env(safe-area-inset-top)) 26px;
+        background: #f8bc34;
+        color: #1f2148;
+      }
+      header img {
+        --size: clamp(250px, 47vw, 440px);
+        position: absolute;
+        top: calc(var(--size) * -0.3);
+        right: calc(var(--size) * -0.28);
+        width: var(--size);
+        opacity: 0.4;
+      }
+      header a {
+        position: relative;
+        display: inline-block;
+        padding-block: 8px;
+        color: inherit;
+        font-weight: 700;
+      }
+      h1 {
+        position: relative;
+        margin: 104px 0 0;
+        font-size: clamp(31px, 7vw, 42px);
+        line-height: 1.12;
+        letter-spacing: -0.015em;
+        text-wrap: balance;
+      }
+      main {
+        padding-block: 26px max(56px, env(safe-area-inset-bottom));
+      }
+      h2 {
+        margin: 34px 0 6px;
+        font-size: 21px;
+        line-height: 1.3;
+      }
+      p,
+      ul {
+        margin: 0 0 10px;
+      }
+      ul {
+        padding-left: 1.15em;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      main a {
+        color: var(--strong);
+      }
+      a:focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 3px;
+      }
+      .date {
+        margin-top: 34px;
+        color: var(--soft);
+        font-size: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="icon-512.png" alt="" />
+      <a href="./">Back to HiKi</a>
+      <h1>What HiKi keeps, and who can see it</h1>
+    </header>
+    <main>
+      <p>HiKi helps friends split what they spend. One person runs it for their friends. It isn’t a company.</p>
+
+      <h2>What comes from Google</h2>
+      <p>
+        When you sign in, Google gives HiKi your name, your email address and your profile picture. HiKi uses them only to sign you in and to
+        show your friends who you are. It can’t see your password, your mail, your contacts or anything else in your Google account.
+      </p>
+
+      <h2>What you put in</h2>
+      <p>
+        Groups with their pictures and notes, the names and email addresses of people you add, expenses, comments, payments, and your UPI ID
+        if you save one.
+      </p>
+      <p>
+        Bills and files from Splitwise are read on your own phone. HiKi keeps the expenses you save from them. A bill you scan or add to an
+        expense is kept with it as a picture or PDF, so your friends can check it. You can take it off before you save, and later too.
+      </p>
+
+      <h2>Who can see it</h2>
+      <ul>
+        <li>People in the same group see your name, picture, email address and UPI ID, and everything in that group, bills and comments too.</li>
+        <li>The person who runs HiKi can see everything it keeps, and can correct it or remove it.</li>
+        <li>
+          HiKi can tell that person on their phone when something changes. Google delivers that message, with the names and amounts in it.
+        </li>
+      </ul>
+      <p>HiKi has no ads, and it never sells your details. It passes on only what this page says.</p>
+
+      <h2>Invites by email</h2>
+      <p>
+        When you add someone with their email address, HiKi sends them an invite with your name and the group’s name in it. A company called
+        Brevo delivers it, so it sees that email and the address it goes to. HiKi’s own list of sent invites is erased after 90 days.
+      </p>
+
+      <h2>Alerts on your phone</h2>
+      <p>
+        You only get them if you turn them on. The company behind your browser delivers them, like Google or Apple. What they say is
+        encrypted, so that company can’t read it. Turning them off, or signing out, ends that.
+      </p>
+
+      <h2>Where it’s kept</h2>
+      <p>
+        In a database at Supabase, on servers in Mumbai. Supabase also notes each sign-in: when it was, on what kind of phone or browser, and
+        from which internet address.
+      </p>
+      <p>This website comes from GitHub, and exchange rates come from Exchange Rate API. Neither is told what’s in your groups.</p>
+      <p>Your phone keeps a copy of your groups too, so HiKi opens without a connection. Signing out removes it.</p>
+
+      <h2>When something breaks</h2>
+      <p>
+        The app reports it with your name, what went wrong, on which screen, the app’s version and the kind of phone. A report is erased 90
+        days after the problem last came up.
+      </p>
+
+      <h2>How long it’s kept</h2>
+      <p>
+        For as long as HiKi is running. When someone deletes an expense or a group, it goes from the app, but a copy is kept so a mistake can
+        be put right. The person who runs HiKi can erase those copies.
+      </p>
+
+      <h2>Taking your details out</h2>
+      <p>
+        Ask the person who runs HiKi to remove you. That erases your account, with your email address, picture and UPI ID. Your name stays
+        next to the expenses you shared, so your friends’ sums still add up. Older copies of a group can hold your details until those are
+        erased too.
+      </p>
+      <p>
+        You can also stop Google from sharing with HiKi, in <a href="https://myaccount.google.com/connections">your Google account</a>.
+      </p>
+
+      <p class="date">Last changed on 28 December 2026.</p>
+    </main>
+  </body>
+</html>

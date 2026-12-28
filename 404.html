@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- The last part makes room for the keyboard on Android, instead of letting it cover what's at the bottom. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <title>HiKi</title>
+    <meta name="description" content="Put in what everyone spends on the trip, the flat or the dinner, and see who pays whom." />
+    <!-- It's for friends, not for search engines. -->
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#F8BC34" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#15172E" media="(prefers-color-scheme: dark)" />
+    <!-- On a phone's Home Screen -->
+    <link rel="manifest" href="/hiki/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/hiki/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="HiKi" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <!-- When someone shares a link -->
+    <meta property="og:title" content="HiKi" />
+    <meta property="og:description" content="Put in what everyone spends on the trip, the flat or the dinner, and see who pays whom." />
+    <meta property="og:image" content="https://cat345678.github.io/hiki/icon-512.png" />
+    <!-- What react-native-web needs: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+    <!-- Something to look at until the app has loaded. -->
+    <style>
+      #opening {
+        display: none;
+      }
+      #root:empty + #opening {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        inset: 0;
+        background: #f8bc34;
+      }
+      #opening img {
+        width: 170px;
+        height: 170px;
+      }
+      @media (prefers-color-scheme: dark) {
+        #root:empty + #opening {
+          background: #15172e;
+        }
+      }
+    </style>
+  <link rel="icon" href="/hiki/favicon.ico"/></head>
+  <body>
+    <noscript>
+      <p>HiKi helps friends split what they spend, and works out who pays whom. It needs JavaScript. Turn it on in your browser’s settings, then open the page again.</p>
+      <p><a href="/hiki/privacy.html">Privacy</a></p>
+    </noscript>
+    <div id="root"></div>
+    <div id="opening" aria-hidden="true">
+      <picture>
+        <source srcset="/hiki/opening-dark.png" media="(prefers-color-scheme: dark)" />
+        <img src="/hiki/opening.png" alt="" />
+      </picture>
+    </div>
+  <script src="/hiki/_expo/static/js/web/entry-707bc3c8ebd4f0e446c9e1c8da3f4446.js" defer></script>
+<script>navigator.serviceWorker?.register('/hiki/sw.js').catch(() => {});</script></body>
+</html>
